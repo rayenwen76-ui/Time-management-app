@@ -1,1 +1,1 @@
-{"name":"My Time & Goal Manager","short_name":"Time Goal","start_url":"./index.html","display":"standalone","background_color":"#fcfaff","theme_color":"#8c68d1","lang":"zh-CN","description":"个人目标、时间记录、每周分析与每日反省"}
+{"name":"My Time & Goal Manager","short_name":"Time Goal","start_url":"./index.html","display":"standalone","background_color":"#fcfaff","theme_color":"#8c68d1","lang":"zh-CN","description":"个人目标、时间记录、每周分析与每日反省","icons":[{"src":"icon.png","sizes":"512x512","type":"image/png"}]}
